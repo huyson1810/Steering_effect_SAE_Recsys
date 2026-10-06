@@ -1,0 +1,10 @@
+# Only the paper figures are published in this repository.
+# Scripts, raw outputs/data, reports and local history stay on disk but untracked.
+*
+
+!/steering_audit/
+!/steering_audit/figures/
+!/steering_audit/figures/**
+
+!/.gitignore
+!/README.md
