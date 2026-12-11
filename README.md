@@ -1,6 +1,6 @@
-# Steering Effect SAE RecSys — Figures
+# Steering Effect of SAE-based latent features on RecSys — Findings
 
-Figures for an ECIR 2027 (IR4Good) submission testing whether SAE (sparse autoencoder) steering is a valid way to "validate" neuron labels in recommender systems. Each figure ships as both `.png` (quick viewing) and `.pdf` (vector, used in the paper).
+Findings for the paper "**Are We Really Validating Sparse-Autoencoder Feature Interpretations in Recommender Systems via Steering?**" at **ECIR 2027**, testing whether SAE (sparse autoencoder) steering is a valid way to "validate" neuron labels in recommender systems. Each figure ships as both `.png` (quick viewing) and `.pdf` (vector, used in the paper).
 
 **Core finding.** Steering a user embedding toward a labeled neuron (`e_u + α·w_k`) fills the recommendation list with that neuron's own top-activating items regardless of whether the neuron's label means anything — the same effect appears for a **random, untrained SAE**. Success is predicted by geometry and item popularity, not concept purity, and it comes with side effects: it only works off the data manifold, it overrides light users first, and it concentrates exposure.
 
