@@ -1,4 +1,4 @@
-# Steering Effect of SAE-based latent features on RecSys — Findings
+# Steering Effect of SAE-based latent features on Recommender Systems — Findings
 
 Findings for the paper "**Are We Really Validating Sparse-Autoencoder Feature Interpretations in Recommender Systems via Steering?**" at **ECIR 2027**, testing whether SAE (sparse autoencoder) steering is a valid way to "validate" neuron labels in recommender systems. Each figure ships as both `.png` (quick viewing) and `.pdf` (vector, used in the paper).
 
